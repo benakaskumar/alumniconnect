@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Embedded Servlet Server",
+            "request": "launch",
+            "mainClass": "servlet.ServletRunner",
+            "classPaths": [
+                "${workspaceFolder}/out",
+                "${workspaceFolder}/lib/javax.servlet-api.jar"
+            ],
+            "args": "8080",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}

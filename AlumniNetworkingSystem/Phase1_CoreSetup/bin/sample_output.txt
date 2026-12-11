@@ -1,0 +1,38 @@
+Output 1 (Successful registration)
+========================================
+   College Alumni Networking System
+========================================
+Enter Username        : Enter Password        : Enter Full Name       : Enter Email           : Enter Graduation Year : Enter Occupation      : 
+Registration Successful!
+
+Alumni Details
+Username        : ananya1
+Password        : ********
+Name            : Ananya Rao
+Email           : ananya@mail.com
+Graduation Year : 2018
+Occupation      : Software Engineer
+
+Output 2 (Invalid username)
+========================================
+   College Alumni Networking System
+========================================
+Enter Username        : Enter Password        : Enter Full Name       : Enter Email           : Enter Graduation Year : Enter Occupation      : Username cannot be empty.
+
+Registration Failed.
+
+Output 3 (Weak password)
+========================================
+   College Alumni Networking System
+========================================
+Enter Username        : Enter Password        : Enter Full Name       : Enter Email           : Enter Graduation Year : Enter Occupation      : Password should contain at least 8 characters.
+
+Registration Failed.
+
+Output 4 (Invalid graduation year)
+========================================
+   College Alumni Networking System
+========================================
+Enter Username        : Enter Password        : Enter Full Name       : Enter Email           : Enter Graduation Year : Enter Occupation      : Graduation year must be between 1980 and 2026.
+
+Registration Failed.

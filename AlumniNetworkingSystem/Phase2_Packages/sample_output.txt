@@ -1,0 +1,78 @@
+Output 1 (Register, login, batchmates)
+========================================
+   College Alumni Networking System
+========================================
+
+1. Register   2. Login   3. List alumni
+4. Search     5. Check batchmates   0. Exit
+Choose : Enter Username        : Enter Password        : Enter Full Name       : Enter Email           : Enter Graduation Year : Enter Department      : Enter Occupation      : 
+Registration Successful!
+
+Alumni Details
+Username        : newalum1
+Name            : New Alumni
+Email           : new@mail.com
+Graduation Year : 2018
+Department      : MCA
+Occupation      : Developer
+
+1. Register   2. Login   3. List alumni
+4. Search     5. Check batchmates   0. Exit
+Choose : Enter Username : Enter Password : 
+Login Successful! Welcome, Ananya Rao
+
+1. Register   2. Login   3. List alumni
+4. Search     5. Check batchmates   0. Exit
+Choose : First username  : Second username : Batchmates - they can connect.
+
+1. Register   2. Login   3. List alumni
+4. Search     5. Check batchmates   0. Exit
+Choose : 
+Output 2 (Weak password)
+========================================
+   College Alumni Networking System
+========================================
+
+1. Register   2. Login   3. List alumni
+4. Search     5. Check batchmates   0. Exit
+Choose : Enter Username        : Enter Password        : Enter Full Name       : Enter Email           : Enter Graduation Year : Enter Department      : Enter Occupation      : Validation Error: Weak password. Use 8+ characters with an uppercase letter and a digit.
+
+Registration Failed.
+
+1. Register   2. Login   3. List alumni
+4. Search     5. Check batchmates   0. Exit
+Choose : 
+Output 3 (Invalid email, then invalid year)
+========================================
+   College Alumni Networking System
+========================================
+
+1. Register   2. Login   3. List alumni
+4. Search     5. Check batchmates   0. Exit
+Choose : Enter Username        : Enter Password        : Enter Full Name       : Enter Email           : Enter Graduation Year : Enter Department      : Enter Occupation      : Validation Error: Invalid email address.
+
+Registration Failed.
+
+1. Register   2. Login   3. List alumni
+4. Search     5. Check batchmates   0. Exit
+Choose : Enter Username        : Enter Password        : Enter Full Name       : Enter Email           : Enter Graduation Year : Enter Department      : Enter Occupation      : Validation Error: Graduation year must be between 1980 and 2026.
+
+Registration Failed.
+
+1. Register   2. Login   3. List alumni
+4. Search     5. Check batchmates   0. Exit
+Choose : 
+Output 4 (Wrong login)
+========================================
+   College Alumni Networking System
+========================================
+
+1. Register   2. Login   3. List alumni
+4. Search     5. Check batchmates   0. Exit
+Choose : Enter Username : Enter Password : Login Error: Username or password is incorrect.
+
+Login Failed.
+
+1. Register   2. Login   3. List alumni
+4. Search     5. Check batchmates   0. Exit
+Choose : 

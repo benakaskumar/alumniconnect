@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<alumniNetwork>
+  <alumniList>
+    <alumni admin="true" username="admin" verified="true">
+      <passwordHash>e86f78a8a3caf0b60d8e74e5942aa6d86dc150cd3c03338aef25b7d2d7e3acc7</passwordHash>
+      <name>Placement Cell Officer</name>
+      <email>admin@college.edu</email>
+      <graduationYear>2000</graduationYear>
+      <department>Admin</department>
+      <occupation>Head of Alumni Relations</occupation>
+      <company>College Administration</company>
+    </alumni>
+    <alumni admin="false" username="ananya" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Ananya Rao</name>
+      <email>ananya@mail.com</email>
+      <graduationYear>2018</graduationYear>
+      <department>MCA</department>
+      <occupation>Senior Software Engineer</occupation>
+      <company>Infosys, Bengaluru</company>
+    </alumni>
+    <alumni admin="false" username="rahul" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Rahul Menon</name>
+      <email>rahul@mail.com</email>
+      <graduationYear>2016</graduationYear>
+      <department>MCA</department>
+      <occupation>Engineering Manager</occupation>
+      <company>Flipkart, Bengaluru</company>
+    </alumni>
+    <alumni admin="false" username="divya" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Divya Shetty</name>
+      <email>divya@mail.com</email>
+      <graduationYear>2020</graduationYear>
+      <department>MBA</department>
+      <occupation>Senior Product Analyst</occupation>
+      <company>Swiggy, Bengaluru</company>
+    </alumni>
+    <alumni admin="false" username="karthik" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Karthik Gowda</name>
+      <email>karthik@mail.com</email>
+      <graduationYear>2015</graduationYear>
+      <department>MCA</department>
+      <occupation>Founder &amp; CTO</occupation>
+      <company>Agrotech AI, Kolar</company>
+    </alumni>
+    <alumni admin="false" username="meera" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Meera Nair</name>
+      <email>meera@mail.com</email>
+      <graduationYear>2019</graduationYear>
+      <department>BCA</department>
+      <occupation>Staff Data Scientist</occupation>
+      <company>Wipro, Chennai</company>
+    </alumni>
+    <alumni admin="false" username="sanjay" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Sanjay Kumar</name>
+      <email>sanjay@mail.com</email>
+      <graduationYear>2021</graduationYear>
+      <department>MCA</department>
+      <occupation>Lead QA Automation Engineer</occupation>
+      <company>TCS, Mysuru</company>
+    </alumni>
+    <alumni admin="false" username="priya_s" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Priya Sundaram</name>
+      <email>priya.s@mail.com</email>
+      <graduationYear>2018</graduationYear>
+      <department>MCA</department>
+      <occupation>Solutions Architect</occupation>
+      <company>Amazon Web Services, Bengaluru</company>
+    </alumni>
+    <alumni admin="false" username="arjun_v" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Arjun Varma</name>
+      <email>arjun.v@mail.com</email>
+      <graduationYear>2017</graduationYear>
+      <department>MBA</department>
+      <occupation>Investment Vice President</occupation>
+      <company>Goldman Sachs, Mumbai</company>
+    </alumni>
+    <alumni admin="false" username="sneha_k" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Sneha Kulkarni</name>
+      <email>sneha.k@mail.com</email>
+      <graduationYear>2022</graduationYear>
+      <department>MCA</department>
+      <occupation>Full Stack Developer</occupation>
+      <company>Zerodha, Bengaluru</company>
+    </alumni>
+    <alumni admin="false" username="rohit_sharma" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Rohit Sharma</name>
+      <email>rohit.s@mail.com</email>
+      <graduationYear>2019</graduationYear>
+      <department>BCA</department>
+      <occupation>Lead UX Designer</occupation>
+      <company>Adobe, Noida</company>
+    </alumni>
+    <alumni admin="false" username="tanvi_m" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Tanvi Mukhopadhyay</name>
+      <email>tanvi.m@mail.com</email>
+      <graduationYear>2020</graduationYear>
+      <department>MCA</department>
+      <occupation>Cybersecurity Specialist</occupation>
+      <company>Cisco, Bengaluru</company>
+    </alumni>
+    <alumni admin="false" username="vikas_j" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Vikas Joshi</name>
+      <email>vikas.j@mail.com</email>
+      <graduationYear>2015</graduationYear>
+      <department>MCA</department>
+      <occupation>Director of Engineering</occupation>
+      <company>PhonePe, Bengaluru</company>
+    </alumni>
+    <alumni admin="false" username="fatima" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Fatima Sheikh</name>
+      <email>fatima@mail.com</email>
+      <graduationYear>2023</graduationYear>
+      <department>MCA</department>
+      <occupation>Cloud Engineer</occupation>
+      <company>Microsoft, Hyderabad</company>
+    </alumni>
+    <alumni admin="false" username="birla" verified="true">
+      <passwordHash>959ca57410fe40b6c8b717e142f72982cb4611f2ce2ccd9c72de343122b365c6</passwordHash>
+      <name>Aditya Birla</name>
+      <email>aditya.birla@mail.com</email>
+      <graduationYear>2024</graduationYear>
+      <department>MCA</department>
+      <occupation>Technology Consultant</occupation>
+      <company>PwC, Bengaluru</company>
+    </alumni>
+    <alumni admin="false" username="deepak_p" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Deepak Patel</name>
+      <email>deepak.p@mail.com</email>
+      <graduationYear>2023</graduationYear>
+      <department>BCA</department>
+      <occupation>AI Research Associate</occupation>
+      <company>IISc Incubation Hub, Bengaluru</company>
+    </alumni>
+    <alumni admin="false" username="nikhil" verified="true">
+      <passwordHash>5de9eb9d0abf918325d8596395a62e613c039f745ddd5a6d32369a17f7dde258</passwordHash>
+      <name>kamath</name>
+      <email>kamath@mail.com</email>
+      <graduationYear>2004</graduationYear>
+      <department>MCA</department>
+      <occupation>stock broker</occupation>
+      <company>zerodha Bangalore</company>
+    </alumni>
+    <alumni admin="false" username="nithin" verified="true">
+      <passwordHash>1594917492499c10a734f5d9c1a5f07e90bcb01e7e95d348329c2ad70e30c68f</passwordHash>
+      <name>nithin</name>
+      <email>nithin@mail.com</email>
+      <graduationYear>2004</graduationYear>
+      <department>MBA</department>
+      <occupation>stock  broker</occupation>
+      <company>zerodha</company>
+    </alumni>
+    <alumni admin="false" username="sundar" verified="true">
+      <passwordHash>e74625694f830ddc467091195c728d4bf3db7fd92876efd134127943ee13c6d9</passwordHash>
+      <name>sundar</name>
+      <email>nithin@mail.com</email>
+      <graduationYear>2023</graduationYear>
+      <department>MCA</department>
+      <occupation>software developer</occupation>
+      <company>google bangalore</company>
+    </alumni>
+    <alumni admin="false" username="Chris" verified="true">
+      <passwordHash>f6dc0af7a6c9a80e64f92e0a6fe03e7742b1c73a288d0d47c7cccd18ff270392</passwordHash>
+      <name>Christopher Laldamsan Amo</name>
+      <email>chris@mail.com</email>
+      <graduationYear>2022</graduationYear>
+      <department>MCA</department>
+      <occupation>Software Engineer</occupation>
+      <company>IBM</company>
+    </alumni>
+    <alumni admin="false" username="nandini" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Nandini Iyer</name>
+      <email>nandini.iyer@mail.com</email>
+      <graduationYear>2021</graduationYear>
+      <department>MCA</department>
+      <occupation>Platform Engineer</occupation>
+      <company>Microsoft, Hyderabad</company>
+    </alumni>
+    <alumni admin="false" username="amitv" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Amit Verma</name>
+      <email>amit.verma@mail.com</email>
+      <graduationYear>2017</graduationYear>
+      <department>BCA</department>
+      <occupation>Senior Product Manager</occupation>
+      <company>Paytm, Noida</company>
+    </alumni>
+    <alumni admin="false" username="shreya" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Shreya Nair</name>
+      <email>shreya.nair@mail.com</email>
+      <graduationYear>2020</graduationYear>
+      <department>MBA</department>
+      <occupation>Business Operations Lead</occupation>
+      <company>Natwest, Kochi</company>
+    </alumni>
+    <alumni admin="false" username="harish" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Harish Rao</name>
+      <email>harish.rao@mail.com</email>
+      <graduationYear>2014</graduationYear>
+      <department>MCA</department>
+      <occupation>Principal Cloud Architect</occupation>
+      <company>Google Cloud, Bengaluru</company>
+    </alumni>
+    <alumni admin="false" username="lina" verified="true">
+      <passwordHash>2ac4757802ddfa9540f285b04d7ba282b55f206b9a4700c11010ebc410cdb4ab</passwordHash>
+      <name>Lina George</name>
+      <email>lina.george@mail.com</email>
+      <graduationYear>2022</graduationYear>
+      <department>MBA</department>
+      <occupation>HR Business Partner</occupation>
+      <company>HCL Technologies, Pune</company>
+    </alumni>
+    <alumni admin="false" username="gaurav" verified="true">
+      <passwordHash>09fbae4f774eac4bd974df5231dd79b5349e355c367989db17f3f7d443a7382d</passwordHash>
+      <name>gaurav</name>
+      <email>gaurav@mail.com</email>
+      <graduationYear>2023</graduationYear>
+      <department>MCA</department>
+      <occupation>software engineer</occupation>
+      <company>ibm bamgalore</company>
+    </alumni>
+  </alumniList>
+  <events>
+    <event>
+      <title>Annual Alumni Homecoming &amp; Gala Dinner 2026</title>
+      <date>2026-12-20</date>
+      <location>Main Campus Amphitheatre</location>
+    </event>
+    <event>
+      <title>Tech Panel: Generative AI &amp; LLMs in Production</title>
+      <date>2026-11-15</date>
+      <location>Virtual (Google Meet)</location>
+    </event>
+    <event>
+      <title>Startup Pitch Sprint &amp; Venture Mentorship</title>
+      <date>2026-11-28</date>
+      <location>Campus Innovation &amp; Incubation Hub</location>
+    </event>
+    <event>
+      <title>Global Alumni Mentorship Day &amp; Mock Interviews</title>
+      <date>2026-12-05</date>
+      <location>Online &amp; Seminar Hall 2</location>
+    </event>
+    <event>
+      <title>Women in Tech Leadership Roundtable</title>
+      <date>2026-12-12</date>
+      <location>Online Webinar</location>
+    </event>
+    <event>
+      <title>10-Year Milestone Reunion: Batch of 2016</title>
+      <date>2026-12-27</date>
+      <location>College Heritage Banquet Hall</location>
+    </event>
+  </events>
+  <announcements>
+    <announcement>
+      <title>Annual Alumni Meet 2026 Registrations Open</title>
+      <date>2026-10-15</date>
+      <body>Join us back on campus for grand batch reunions, department tours, panel talks, and celebratory networking dinner.</body>
+    </announcement>
+    <announcement>
+      <title>Final Year Student Mentorship Drive 2026</title>
+      <date>2026-10-22</date>
+      <body>Alumni with 2+ years of industry experience are invited to mentor final year students for mock interviews and career planning.</body>
+    </announcement>
+    <announcement>
+      <title>Campus Placement Alumni Referral Channel Launched</title>
+      <date>2026-10-28</date>
+      <body>Alumni looking to hire talent from their alma mater can now post direct hiring referrals and opening links through the placement cell.</body>
+    </announcement>
+    <announcement>
+      <title>Digital Library &amp; IEEE Research Access for Alumni</title>
+      <date>2026-11-01</date>
+      <body>All verified alumni now receive complimentary off-campus digital library access and international research journal subscriptions.</body>
+    </announcement>
+  </announcements>
+</alumniNetwork>

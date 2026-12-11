@@ -1,0 +1,32 @@
+{
+	"folders": [
+		{
+			"name": "Phase 1: Core Setup",
+			"path": "AlumniNetworkingSystem/Phase1_CoreSetup"
+		},
+		{
+			"name": "Phase 2: Packages & Reliability",
+			"path": "AlumniNetworkingSystem/Phase2_Packages"
+		},
+		{
+			"name": "Phase 3: Web Application",
+			"path": "AlumniNetworkingSystem/Phase3_Web_HTML_CSS_XML"
+		},
+		{
+			"name": "Phase 4: Desktop GUI & Testing",
+			"path": "AlumniNetworkingSystem/Phase4_Interface_Testing_Deployment"
+		}
+	],
+	"settings": {
+		"java.debug.settings.onBuildFailureProceed": true,
+		"java.jdt.ls.java.home": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot",
+		"terminal.integrated.env.windows": {
+			"JAVA_HOME": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot",
+			"PATH": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin;${env:PATH}"
+		},
+		"files.readonlyInclude": {
+			"{**/.c4z/.extsrcs/*.PROTSYM.cbl,**/.c4z/.extsrcs/*.PROTSYM.listing}": true
+		}
+	}
+}
+

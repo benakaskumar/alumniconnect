@@ -1,0 +1,59 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "type": "java",
+            "name": "Phase 4: Run Automated Tests (TestRunner)",
+            "request": "launch",
+            "mainClass": "app.TestRunner",
+            "projectName": "phase4-interface-testing-deployment",
+            "workingDirectory": "${workspaceFolder}/AlumniNetworkingSystem/Phase4_Interface_Testing_Deployment"
+        },
+        {
+            "type": "java",
+            "name": "Phase 4: Launch Desktop Application (Main)",
+            "request": "launch",
+            "mainClass": "app.Main",
+            "projectName": "phase4-interface-testing-deployment",
+            "workingDirectory": "${workspaceFolder}/AlumniNetworkingSystem/Phase4_Interface_Testing_Deployment"
+        },
+        {
+            "type": "java",
+            "name": "Phase 3: Run Embedded Servlet Server",
+            "request": "launch",
+            "mainClass": "servlet.ServletRunner",
+            "classPaths": [
+                "${workspaceFolder}/AlumniNetworkingSystem/Phase3_Web_HTML_CSS_XML/out",
+                "${workspaceFolder}/AlumniNetworkingSystem/Phase3_Web_HTML_CSS_XML/lib/javax.servlet-api.jar"
+            ],
+            "args": "8080",
+            "cwd": "${workspaceFolder}/AlumniNetworkingSystem/Phase3_Web_HTML_CSS_XML"
+        },
+        {
+            "type": "java",
+            "name": "Phase 3: Run Web Application",
+            "request": "launch",
+            "mainClass": "app.Main",
+            "projectName": "phase3-web-html-css-xml",
+            "args": "8080",
+            "workingDirectory": "${workspaceFolder}/AlumniNetworkingSystem/Phase3_Web_HTML_CSS_XML"
+        },
+        {
+            "type": "java",
+            "name": "Phase 2: Run CLI Application",
+            "request": "launch",
+            "mainClass": "app.Main",
+            "projectName": "phase2-packages",
+            "workingDirectory": "${workspaceFolder}/AlumniNetworkingSystem/Phase2_Packages"
+        },
+        {
+            "type": "java",
+            "name": "Phase 1: Run Core Setup",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "phase1-core-setup",
+            "workingDirectory": "${workspaceFolder}/AlumniNetworkingSystem/Phase1_CoreSetup"
+        }
+    ]
+}
